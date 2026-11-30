@@ -1,0 +1,8 @@
+{
+  "name": "Galería Sheikah",
+  "description": "Galería de fotos inspirada en la Tableta Sheikah de Zelda: Breath of the Wild con diseño clásico de galería de imágenes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

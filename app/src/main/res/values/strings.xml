@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Galería Sheikah</string>
+    <string name="tab_photos">Fotos</string>
+    <string name="tab_albums">Álbumes</string>
+    <string name="action_import">Importar</string>
+    <string name="action_new_album">Nuevo álbum</string>
+    <string name="action_favorite">Favorita</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_edit">Filtro</string>
+    <string name="action_move_album">Álbum</string>
+    <string name="action_info">Detalles</string>
+    <string name="action_delete">Eliminar</string>
+    <string name="action_restore">Restaurar</string>
+    <string name="search_placeholder">Buscar recuerdos, notas o etiquetas…</string>
+    <string name="empty_photos_title">Sin capturas registradas</string>
+    <string name="empty_photos_subtitle">Importa imágenes desde tu dispositivo para almacenarlas en la Tableta Sheikah.</string>
+    <string name="empty_favorites_title">Sin favoritas aún</string>
+    <string name="empty_favorites_subtitle">Marca tus capturas destacadas con la estrella dorada para verlas aquí.</string>
+</resources>
